@@ -1,0 +1,123 @@
+/* X Feed Filter Styles */
+
+.xfilter-dimmed {
+  opacity: 0.45 !important;
+  filter: blur(0.9px);
+  transition: opacity 0.2s ease, filter 0.2s ease;
+}
+
+.xfilter-dimmed:hover {
+  opacity: 0.9 !important;
+  filter: blur(0);
+}
+
+.xfilter-annotated {
+  position: relative !important;
+}
+
+.xfilter-label {
+  position: absolute;
+  top: 8px;
+  left: 10px;
+  right: 10px;
+  z-index: 40;
+  padding: 6px 10px;
+  border-radius: 10px;
+  border: 1px solid rgba(239, 68, 68, 0.22);
+  background: rgba(15, 20, 25, 0.94);
+  color: #d7dbdc;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 11px;
+  line-height: 1.35;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  pointer-events: auto;
+}
+
+.xfilter-label-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  white-space: nowrap;
+}
+
+.xfilter-slop {
+  background: rgba(239, 68, 68, 0.2);
+  color: #ff8181;
+}
+
+.xfilter-suspicious {
+  background: rgba(245, 158, 11, 0.2);
+  color: #ffc66d;
+}
+
+.xfilter-mild {
+  background: rgba(59, 130, 246, 0.2);
+  color: #8fbcff;
+}
+
+.xfilter-blocked {
+  background: rgba(236, 72, 153, 0.24);
+  color: #ffb5df;
+}
+
+.xfilter-label-signals {
+  flex: 1;
+  min-width: 0;
+  max-width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  color: #a7b2b8;
+}
+
+.xfilter-action {
+  border: 0;
+  background: rgba(239, 68, 68, 0.2);
+  color: #ffd4d4;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 8px;
+  cursor: pointer;
+}
+
+.xfilter-action:hover {
+  background: rgba(239, 68, 68, 0.3);
+}
+
+.xfilter-collapsed {
+  position: relative;
+  min-height: 42px;
+}
+
+.xfilter-collapsed > *:not(.xfilter-stub) {
+  display: none !important;
+}
+
+.xfilter-stub {
+  position: relative;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 42px;
+  border-radius: 10px;
+  border: 1px dashed rgba(113, 118, 123, 0.45);
+  background: rgba(15, 20, 25, 0.8);
+  color: #b7c0c5;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 12px;
+  pointer-events: auto;
+}
+
+.xfilter-stub-divider {
+  color: #6f7a82;
+}
